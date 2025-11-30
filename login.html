@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snaxxy - Login</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .login-split {
+        height: 100vh;
+        overflow: hidden;
+      }
+      .login-form-section {
+        background-color: #8db397;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .login-img-section {
+        background-image: url("placeholder-collage.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row login-split">
+        <div class="col-lg-6 login-form-section p-5">
+          <div class="w-100" style="max-width: 500px">
+            <h1 class="display-4 fw-bold mb-2">Let’s sign you in.</h1>
+            <p class="fs-4 mb-5 text-dark opacity-75">
+              Welcome back. You have been missed.
+            </p>
+
+            <form>
+              <div class="mb-4">
+                <input
+                  type="text"
+                  class="form-control form-control-lg custom-input"
+                  placeholder="Email or Mobile no."
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="password"
+                  class="form-control form-control-lg custom-input"
+                  placeholder="Password"
+                />
+              </div>
+              <button
+                type="submit"
+                class="btn btn-gold w-100 btn-lg rounded-pill fw-bold text-dark-green shadow"
+              >
+                Sign In
+              </button>
+            </form>
+
+            <p class="mt-4 text-center fs-5">
+              Don’t have an account yet?
+              <a href="#" class="text-gold fw-bold">Register</a>
+            </p>
+            <div class="text-center mt-3">
+              <a href="index.html" class="text-white text-decoration-none"
+                ><i class="bi bi-arrow-left"></i> Back to Home</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="col-lg-6 login-img-section d-none d-lg-block bg-dark-green position-relative"
+        >
+          <div
+            class="position-absolute top-50 start-50 translate-middle text-white text-center"
+          >
+            <h2>#GetSnaxxy</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+:root {
+  --bg-main: #8db397;
+  --bg-dark-green: #12362e;
+  --color-gold: #cd791f;
+  --color-pink: #ae225b;
+  --color-red: #710f2e;
+  --color-purple: #431525;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-main {
+  background-color: var(--bg-main);
+}
+.bg-dark-green {
+  background-color: var(--bg-dark-green);
+}
+.text-gold {
+  color: var(--color-gold) !important;
+}
+.text-dark-green {
+  color: var(--bg-dark-green) !important;
+}
+
+/* Navbar Pill */
+.snaxxy-nav-pill {
+  background-color: #334a1e;
+  border-radius: 20px;
+}
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  padding: 8px 20px !important;
+}
+.nav-link:hover {
+  color: var(--color-gold) !important;
+}
+
+/* Buttons */
+.btn-gold {
+  background-color: var(--color-gold);
+  color: var(--bg-dark-green);
+  border: none;
+  transition: transform 0.2s;
+}
+.btn-gold:hover {
+  background-color: #e68a25;
+  transform: scale(1.05);
+}
+
+/* Decorative Blobs (Hero) */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  z-index: 0;
+}
+.blob-orange {
+  width: 600px;
+  height: 600px;
+  background: var(--color-gold);
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.4;
+}
+.blob-dark {
+  width: 500px;
+  height: 500px;
+  background: var(--color-red);
+  top: 100px;
+  left: 20%;
+  opacity: 0.3;
+}
+
+/* Flavor Cards (Home) */
+.flavor-card {
+  height: 400px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: transform 0.3s;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+.flavor-card:hover {
+  transform: translateY(-10px);
+}
+.bg-green-card {
+  background: linear-gradient(135deg, #587b39, #293630);
+}
+.bg-red-card {
+  background: linear-gradient(135deg, #ae225b, #710f2e);
+}
+.bg-purple-card {
+  background: linear-gradient(135deg, #6c4675, #431525);
+}
+
+/* Login Input Styling */
+.custom-input {
+  background: rgba(205, 121, 31, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  color: #000;
+}
+.custom-input::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* Story Box */
+.story-box {
+  background: rgba(18, 54, 46, 0.9);
+  border-radius: 40px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Product Page Image Box */
+.product-img-box {
+  width: 350px;
+  height: 450px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  font-weight: bold;
+}
+
+/* Related Product Cards */
+.related-card {
+  background: #293630;
+  border-radius: 25px;
+  padding: 20px;
+  color: white;
+}
